@@ -1,0 +1,15 @@
+{
+  "name": "آپشن‌یار",
+  "short_name": "آپشن‌یار",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fa",
+  "theme_color": "#102a43",
+  "icons": [
+    {
+      "src": "assets/option-yar-logo.png",
+      "sizes": "1240x1240",
+      "type": "image/png"
+    }
+  ]
+}
